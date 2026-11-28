@@ -2,7 +2,7 @@
 
 BuildBuddy is a beginner-friendly developer tool that analyzes common CI/CD build logs. It detects familiar error patterns, explains what they usually mean, and suggests practical troubleshooting steps.
 
-It is designed as a small portfolio project related to Harness's Software Engineering / Forward Deployed Engineering internship focus areas: CI/CD, debugging, root-cause analysis, developer tooling, APIs, and applied AI.
+
 
 ## Features
 
@@ -278,20 +278,10 @@ Make sure `.github/workflows/tests.yml` was committed and pushed to the default 
 - Add Docker packaging.
 - Add Bandit security scanning.
 
-## 13. Resume description
-
-**BuildBuddy – CI/CD Build Log Analyzer**  
-*Python, Streamlit, Regex, Gemini API, GitHub Actions, Pytest*
-
-- Developed a Streamlit-based tool to analyze CI/CD build logs and identify common dependency, syntax, testing, Docker, and configuration errors.
-- Implemented rule-based error classification with matched log evidence, root-cause explanations, and actionable troubleshooting suggestions.
-- Integrated an optional Gemini API feature to generate additional natural-language explanations for build failures.
-- Configured a GitHub Actions workflow to install dependencies and execute automated tests on pushes and pull requests.
-
-Only include the Gemini integration and other features on your resume after you have tested them yourself.
+ 
 
 
-## 14. Deploy BuildBuddy on Render
+## 13. Deploy BuildBuddy on Render
 
 The easiest portfolio deployment is a Render web service.
 
